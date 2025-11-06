@@ -55,6 +55,10 @@ The figure below shows individual-level choice-probability distributions — ill
 # Interactions
 mlogit(choice ~ apple:segment + samsung:segment + price:segment | 0, data=mdat1)
 
+---
+
+*Author: Steven H. King — UC San Diego, 2025*
+
 # Continuous heterogeneity
 mlogit(choice ~ phone_id + price + price:total_minutes | 0, data=mdat1)
 
